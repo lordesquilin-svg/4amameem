@@ -1,0 +1,636 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID://xAI Grok Calendar//EN
+
+BEGIN:VEVENT
+UID:birthday-1@grok.xai
+DTSTART:20260105T060000
+DTEND:20260106T060000
+SUMMARY:Cumpleaños del Cap. 1/o. F.A.C.V. Jesus Chayanne Alemán Sotomayor
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-2@grok.xai
+DTSTART:20260111T060000
+DTEND:20260112T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Cab. José Antonio Salcedo Jaquez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 32
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-3@grok.xai
+DTSTART:20260111T060000
+DTEND:20260112T060000
+SUMMARY:Cumpleaños del Cap. 2/o. Pol. Mil. Manuel Alejandro Galicia Mendoza
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 29
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-4@grok.xai
+DTSTART:20260116T060000
+DTEND:20260117T060000
+SUMMARY:Cumpleaños del Cap. 2/o. I. C. David Mascareñas Galván
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 34
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-5@grok.xai
+DTSTART:20260117T060000
+DTEND:20260118T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Intdte. Jessica Aracely Lizarraga Fletes
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 35
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-6@grok.xai
+DTSTART:20260121T060000
+DTEND:20260122T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Cab. Jesús Servando Mata Quiñones
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 34
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-7@grok.xai
+DTSTART:20260121T060000
+DTEND:20260122T060000
+SUMMARY:Cumpleaños del Tte. A.B. Fernando Morales Reyna
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 32
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-8@grok.xai
+DTSTART:20260125T060000
+DTEND:20260126T060000
+SUMMARY:Cumpleaños del Cap 1/o. Cab. Guillermo Alejandro Paredes Villanueva
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-9@grok.xai
+DTSTART:20260126T060000
+DTEND:20260127T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Carlos Jonathan Alatorre González
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 34
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-10@grok.xai
+DTSTART:20260126T060000
+DTEND:20260127T060000
+SUMMARY:Cumpleaños del Tte. A.B. Brandon Conrady Chavarría Gutiérrez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 28
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-11@grok.xai
+DTSTART:20260131T060000
+DTEND:20260201T060000
+SUMMARY:Cumpleaños del Cap. 1/o. F.A.P.A. Cristian Enrique Hernández Gómez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-12@grok.xai
+DTSTART:20260201T060000
+DTEND:20260202T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Aegta. Ángel Heriberto Hernández Lugo
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 32
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-13@grok.xai
+DTSTART:20260222T060000
+DTEND:20260223T060000
+SUMMARY:Cumpleaños del Cap 2/o A.B. Alberto Jair Duran Ortega
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-14@grok.xai
+DTSTART:20260225T060000
+DTEND:20260226T060000
+SUMMARY:Cumpleaños del Cap 1/o Inf. Miguel Antonio Carreto Pérez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 36
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-15@grok.xai
+DTSTART:20260228T060000
+DTEND:20260301T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Trans. Adolfo Priego Barojas
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 41
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-16@grok.xai
+DTSTART:20260308T060000
+DTEND:20260309T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Juan Manuel Robles Solano
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 41
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-17@grok.xai
+DTSTART:20260311T060000
+DTEND:20260312T060000
+SUMMARY:Cumpleaños del Cap 1/o Inf Naarmam Silva Adán
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 34
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-18@grok.xai
+DTSTART:20260315T060000
+DTEND:20260316T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Luis Enrique Valdez Muñoz
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 32
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-19@grok.xai
+DTSTART:20260324T060000
+DTEND:20260325T060000
+SUMMARY:Cumpleaños del Cap. 2/o. Inf. César Alexis Niño Manzanarez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 30
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-20@grok.xai
+DTSTART:20260405T060000
+DTEND:20260406T060000
+SUMMARY:Cumpleaños del Myr. Inf. Hánder Junior Castañeda Javier
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 36
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-21@grok.xai
+DTSTART:20260406T060000
+DTEND:20260407T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Cab. Luis Antonio Cruz Ruiz
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-22@grok.xai
+DTSTART:20260406T060000
+DTEND:20260407T060000
+SUMMARY:Cumpleaños del Cap. 1/o Inf. Oscar Daniel Rivero Alvarez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-23@grok.xai
+DTSTART:20260408T060000
+DTEND:20260409T060000
+SUMMARY:Cumpleaños del Cap. 2/o. Inf. Jonathan Nova Alvarado
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 37
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-24@grok.xai
+DTSTART:20260411T060000
+DTEND:20260412T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Manuel Anibal Gurrola Villalobos
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 35
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-25@grok.xai
+DTSTART:20260411T060000
+DTEND:20260412T060000
+SUMMARY:Cumpleaños del Cap. 1/o Art Julio Alberto Dalton Cerros Astudillo
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 34
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-26@grok.xai
+DTSTART:20260413T060000
+DTEND:20260414T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Daniel Brambila Sibaja
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 32
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-27@grok.xai
+DTSTART:20260420T060000
+DTEND:20260421T060000
+SUMMARY:Cumpleaños del Cap 1/o. Inf. Luis Uriel Vargas Tapia
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-28@grok.xai
+DTSTART:20260422T060000
+DTEND:20260423T060000
+SUMMARY:Cumpleaños del Myr. Cab. Eduardo Mejía Revilla
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 36
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-29@grok.xai
+DTSTART:20260424T060000
+DTEND:20260425T060000
+SUMMARY:Cumpleaños del Cap. 2/o. Zpdrs. Lamberto Linares Calles
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 30
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-30@grok.xai
+DTSTART:20260427T060000
+DTEND:20260428T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Juan Carlos Julian Tapia
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 34
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-31@grok.xai
+DTSTART:20260504T060000
+DTEND:20260505T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Efren Zepeda Reynaga
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 35
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-32@grok.xai
+DTSTART:20260517T060000
+DTEND:20260518T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Yabeth Omar Luna Hahuatzin
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 35
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-33@grok.xai
+DTSTART:20260518T060000
+DTEND:20260519T060000
+SUMMARY:Cumpleaños del Tte. Zpdrs. Roberto García Rodríguez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 29
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-34@grok.xai
+DTSTART:20260522T060000
+DTEND:20260523T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Zpdrs. Geovanni Román Ortega
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 36
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-35@grok.xai
+DTSTART:20260522T060000
+DTEND:20260523T060000
+SUMMARY:Cumpleaños del Cap. 2/o Inf. Lucas Eduardo de los Santos Toledo
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 34
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-36@grok.xai
+DTSTART:20260526T060000
+DTEND:20260527T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Art. Luis Fernando Bedolla Arreola
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 38
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-37@grok.xai
+DTSTART:20260526T060000
+DTEND:20260527T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Cab. Jesus Ramon Magaña Meza
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-38@grok.xai
+DTSTART:20260528T060000
+DTEND:20260529T060000
+SUMMARY:Cumpleaños del Cap. 1/o. del A.B. Juan Pablo Hernández Zempoaltecatl
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-39@grok.xai
+DTSTART:20260529T060000
+DTEND:20260530T060000
+SUMMARY:Cumpleaños del Cap. 1/o. A.B. Mario Alberto Bernardino Bustos
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-40@grok.xai
+DTSTART:20260530T060000
+DTEND:20260531T060000
+SUMMARY:Cumpleaños del Cap. 2/o. Cab. Héctor de Jesus Barrera Alvarez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-41@grok.xai
+DTSTART:20260602T060000
+DTEND:20260603T060000
+SUMMARY:Cumpleaños del CAP. 1/o. F.A.P.A. Gustavo Hipolito Rivera
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-42@grok.xai
+DTSTART:20260606T060000
+DTEND:20260607T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Yetlanezi Cosgaya Veloz
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-43@grok.xai
+DTSTART:20260606T060000
+DTEND:20260607T060000
+SUMMARY:Cumpleaños del Tte. Pol. Mil. David Alberto Obregón Martínez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 27
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-44@grok.xai
+DTSTART:20260609T060000
+DTEND:20260610T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Luis Enrique Martínez Luis
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 34
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-45@grok.xai
+DTSTART:20260610T060000
+DTEND:20260611T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Art. Juan Carlos Ibarra Soria
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-46@grok.xai
+DTSTART:20260620T060000
+DTEND:20260621T060000
+SUMMARY:Cumpleaños del Cap. 2/o. F.A.P.A. Jesús Armando Sánchez Medina
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-47@grok.xai
+DTSTART:20260628T060000
+DTEND:20260629T060000
+SUMMARY:Cumpleaños del Cap. 2/o. Indte. Vanessa Sánchez Loma
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 28
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-48@grok.xai
+DTSTART:20260707T060000
+DTEND:20260708T060000
+SUMMARY:Cumpleaños del Cap. 1/o. I.I. César Jiménez Aguirre
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-49@grok.xai
+DTSTART:20260709T060000
+DTEND:20260710T060000
+SUMMARY:Cumpleaños del Cap. 1/o Inf. José de Jesús Vázquez López
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 36
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-50@grok.xai
+DTSTART:20260712T060000
+DTEND:20260713T060000
+SUMMARY:Cumpleaños del Cap.1/o Inf. Williams Torres Medina
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 38
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-51@grok.xai
+DTSTART:20260719T060000
+DTEND:20260720T060000
+SUMMARY:Cumpleaños del Cap. 2/o. A. B. Eduardo Gómez González
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 29
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-52@grok.xai
+DTSTART:20260721T060000
+DTEND:20260722T060000
+SUMMARY:Cumpleaños del Tte. A.B. Dylan Michel Arteaga Cisneros
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 28
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-53@grok.xai
+DTSTART:20260727T060000
+DTEND:20260728T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Francisco Rodríguez Rodríguez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 35
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-54@grok.xai
+DTSTART:20260729T060000
+DTEND:20260730T060000
+SUMMARY:Cumpleaños del Cap. 2/o inf. Eduardo Garcia Cruz
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 29
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-55@grok.xai
+DTSTART:20260808T060000
+DTEND:20260809T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Rosendo Casimiro Ramírez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 32
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-56@grok.xai
+DTSTART:20260814T060000
+DTEND:20260815T060000
+SUMMARY:Cumpleaños del Tte. Inf. Juan Bernardo Villa Viruette
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 27
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-57@grok.xai
+DTSTART:20260815T060000
+DTEND:20260816T060000
+SUMMARY:Cumpleaños del Cap.1/o Inf. Mario Salazar Yañez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 36
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-58@grok.xai
+DTSTART:20260823T060000
+DTEND:20260824T060000
+SUMMARY:Cumpleaños del Cap. 2/o. Art. Alam Hernández Galicia
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 29
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-59@grok.xai
+DTSTART:20260826T060000
+DTEND:20260827T060000
+SUMMARY:Cumpleaños del Cap. 2/o. F.A.P.A. Roberto Rincón Vega
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 30
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-60@grok.xai
+DTSTART:20260826T060000
+DTEND:20260827T060000
+SUMMARY:Cumpleaños del Cap. 2/o. A.B. Darío Gregorio Guerrero González
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 30
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-61@grok.xai
+DTSTART:20260829T060000
+DTEND:20260830T060000
+SUMMARY:Cumpleaños del Cap. 2/o. Cab. José Antonio Camarena Becerra
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 30
+END:VEVENT
+BEGIN:VEVENT
+UID:birthday-62@grok.xai
+DTSTART:20260830T060000
+DTEND:20260831T060000
+SUMMARY:Cumpleaños del Cap. 2/o. Inf. José Ángel Chávez Navarrete
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-63@grok.xai
+DTSTART:20260831T060000
+DTEND:20260901T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Jesús Arturo Chacón Rojas
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-79@grok.xai
+DTSTART:20251023T060000
+DTEND:20251024T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Edgar López Curiel
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 32
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-80@grok.xai
+DTSTART:20251025T060000
+DTEND:20251026T060000
+SUMMARY:Cumpleaños del Cap. 1/o. F.A.Met. Eric Estevez Dorantes
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 41
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-81@grok.xai
+DTSTART:20251025T060000
+DTEND:20251026T060000
+SUMMARY:Cumpleaños del Cap. 2/o. Pol. Mil. Gerardo Téllez Hernández
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 35
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-82@grok.xai
+DTSTART:20251030T060000
+DTEND:20251031T060000
+SUMMARY:Cumpleaños del Cap. 2/o. F.A.P.A. Miguel Ángel Barreiro Montero
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 29
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-83@grok.xai
+DTSTART:20251112T060000
+DTEND:20251113T060000
+SUMMARY:Cumpleaños del Cap. 2/o. I.C.E. René Román de los santos Aquino
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-84@grok.xai
+DTSTART:20251113T060000
+DTEND:20251114T060000
+SUMMARY:Cumpleaños del Tte. Pol. Mil. Rodolfo García Posadas
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 26
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-85@grok.xai
+DTSTART:20251114T060000
+DTEND:20251115T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf Jesús Gilberto González Ramírez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-86@grok.xai
+DTSTART:20251114T060000
+DTEND:20251115T060000
+SUMMARY:Cumpleaños del Cap. 2/o. F.A.C.V Marvin Hernández Navarrete
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-87@grok.xai
+DTSTART:20251129T060000
+DTEND:20251130T060000
+SUMMARY:Cumpleaños del Cap. 1/o A.B. Antonio Hernández Segura
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-88@grok.xai
+DTSTART:20251206T060000
+DTEND:20251207T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Art. Sergio Antonio Olvera Carbajal
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 31
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-89@grok.xai
+DTSTART:20251210T060000
+DTEND:20251211T060000
+SUMMARY:Cumpleaños del Cap. 1o. F.A.P.A. Sergio Jonathan Martínez López
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 32
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-90@grok.xai
+DTSTART:20251212T060000
+DTEND:20251213T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Jesús Pérez Méndez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 33
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-91@grok.xai
+DTSTART:20251213T060000
+DTEND:20251214T060000
+SUMMARY:Cumpleaños del Cap 1/o. Cab. Daniel Arturo Càrdenas Sosa
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 32
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-92@grok.xai
+DTSTART:20251214T060000
+DTEND:20251215T060000
+SUMMARY:Cumpleaños del Cap.1/o Inf. Oscar Raymundo Castillo Ramírez
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 37
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-93@grok.xai
+DTSTART:20251222T060000
+DTEND:20251223T060000
+SUMMARY:Cumpleaños del Cap. 1/o. Inf. Wenceslao Dillanes Aguirre
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 35
+END:VEVENT
+
+BEGIN:VEVENT
+UID:birthday-94@grok.xai
+DTSTART:20251228T060000
+DTEND:20251229T060000
+SUMMARY:Cumpleaños del Tte. P.M. Jorge Ventura Martin López
+DESCRIPTION: la 4/a. ANT. M.A.M.E.E.M. te desea un Feliz Cumpleaños!, Edad: 28
+END:VEVENT
+
+END:VCALENDAR
